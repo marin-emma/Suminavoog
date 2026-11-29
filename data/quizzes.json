@@ -126,16 +126,35 @@
     "credit": "credit"
   },
   {
-    "id": "quiz-",                   
-    "title": "",
-    "image": "images/",
+    
+    "id": "kassitõug",                   
+    "title": "Mis kassitõug sa oled?",
+    "image": "images/mainecoon.jpg",
     "credit": "credit"
   },
   {
-    "id": "quiz-",                   
-    "title": "",
-    "image": "images/",
+    "id": "kodujuust",                   
+    "title": "Mis kodujuustu maitse sa oled?",
+    "image": "images/klassikaline.jpg",
     "credit": "credit"
+  },
+  {
+    "id": "võileib",                   
+    "title": "Mis võileivamääre sa oled?",
+    "image": "images/voi.jpg ",
+    "credit": "credit"
+  },
+  {
+    "id": "aastaaeg",                   
+    "title": "Mis aastaaeg sa oled?",
+    "image": "images/aastaaeg.jpg",
+    "credit": "https://images.pexels.com/photos/691067/pexels-photo-691067.jpeg"
+  },
+  {
+    "id": "mitu-kassi",                   
+    "title": "Mitu kassi sul olema peaks?",
+    "image": "images/mitukassi.jpg",
+    "credit": "https://images.pexels.com/photos/12201994/pexels-photo-12201994.jpeg"
   },
   {
     "id": "quiz-",                   

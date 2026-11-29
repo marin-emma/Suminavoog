@@ -1,0 +1,253 @@
+
+{
+  "title": "Mis aastaaeg sa oled?",
+  "description": "Vasta küsimustele ja saa teada, milline aastaaeg sinu iseloomuga kõige paremini sobib!",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Milline oleks sinu kõige tõenäolisem põhjus kuulsaks saamiseks?",
+      "options": [
+        {
+          "text": "Oled kogemata sattunud mingisse väga legendaarsesse olukorda.",
+          "scores": { "suvi": 1 }
+        },
+        {
+          "text": "Sinu stiili ja esteetikat hakatakse Pinterestis kopeerima.",
+          "scores": { "sugis": 1 }
+        },
+        {
+          "text": "Ütlesid midagi nii veidrat, et inimesed hakkasid sind kultusfiguuriks pidama.",
+          "scores": { "talv": 1 }
+        },
+        {
+          "text": "Läksid täiesti valele üritusele ja jäid sinna ikkagi terveks õhtuks.",
+          "scores": { "kevad": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Millise inimese energiaga sa kõige rohkem samastud?",
+      "options": [
+        {
+          "text": "See, kellel on alati mingi plaan ja kõik tahavad temaga kaasa tulla.",
+          "scores": { "suvi": 1 }
+        },
+        {
+          "text": "See, kes kuulab head muusikat ja näeb alati hea välja.",
+          "scores": { "sugis": 1 }
+        },
+        {
+          "text": "See, kes võib nädal aega mitte vastata ja siis kirjutada „mis teed?“.",
+          "scores": { "talv": 1 }
+        },
+        {
+          "text": "See, kes muudab iga kolme päeva tagant oma isiksust.",
+          "scores": { "kevad": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Sulle antakse 500 eurot, aga pead selle kohe ära kulutama. Mida ostad?",
+      "options": [
+        {
+          "text": "Lennupiletid kuhugi, kus sa pole kunagi käinud.",
+          "scores": { "suvi": 1 }
+        },
+        {
+          "text": "Riided, parfüüm ja midagi, mida sa tegelikult ei vaja.",
+          "scores": { "sugis": 1 }
+        },
+        {
+          "text": "Midagi väga spetsiifilist, millest keegi teine aru ei saa.",
+          "scores": { "talv": 1 }
+        },
+        {
+          "text": "15 erinevat asja, sest sa ei suutnud otsustada.",
+          "scores": { "kevad": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Milline oleks sinu biggest red flag?",
+      "options": [
+        {
+          "text": "Ma ütlen alati „veel viis minutit“ ja kaon lõpuks kolmeks tunniks.",
+          "scores": { "suvi": 1 }
+        },
+        {
+          "text": "Ma olen vahel liiga pretentious oma muusika- ja filmimaitsega.",
+          "scores": { "sugis": 1 }
+        },
+        {
+          "text": "Ma arvan, et olen teistest inimestest natuke erinev.",
+          "scores": { "talv": 1 }
+        },
+        {
+          "text": "Ma ei tea kunagi, mida ma tahan, aga tean täpselt, mida ma ei taha.",
+          "scores": { "kevad": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Sa saad üheks päevaks olla täiesti keegi teine. Kelle valid?",
+      "options": [
+        {
+          "text": "Inimene, kes on alati VIP-listis ja tunneb kõiki.",
+          "scores": { "suvi": 1 }
+        },
+        {
+          "text": "Keegi, kes elab vanas Euroopa linnas ja joob kohvi ilusas kohvikus.",
+          "scores": { "sugis": 1 }
+        },
+        {
+          "text": "Inimene, kelle kohta liiguvad kuulujutud, aga keegi ei tea midagi kindlat.",
+          "scores": { "talv": 1 }
+        },
+        {
+          "text": "Keegi, kes alustab esmaspäeval täiesti uut elu.",
+          "scores": { "kevad": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "Millise lause ütled kõige tõenäolisemalt?",
+      "options": [
+        {
+          "text": "„YOLO, teeme ära.“",
+          "scores": { "suvi": 1 }
+        },
+        {
+          "text": "„See on tegelikult päris hea album.“",
+          "scores": { "sugis": 1 }
+        },
+        {
+          "text": "„Te ei saaks niikuinii aru.“",
+          "scores": { "talv": 1 }
+        },
+        {
+          "text": "„Ma tunnen, et vajan muutust.“",
+          "scores": { "kevad": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "Milline oleks sinu ideaalne reede õhtu?",
+      "options": [
+        {
+          "text": "Sõbrad, muusika ja plaanid, mis tekivad jooksvalt.",
+          "scores": { "suvi": 1 }
+        },
+        {
+          "text": "Hea söök, film ja mõnus atmosfäär.",
+          "scores": { "sugis": 1 }
+        },
+        {
+          "text": "Mitte ühtegi plaani ega kohustust.",
+          "scores": { "talv": 1 }
+        },
+        {
+          "text": "Lähed välja, aga ei tea ise ka, miks või kuhu.",
+          "scores": { "kevad": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "text": "Millise asja pärast sa kõige tõenäolisemalt sõbraga vaidlema hakkad?",
+      "options": [
+        {
+          "text": "Kes valib järgmise koha, kuhu minna.",
+          "scores": { "suvi": 1 }
+        },
+        {
+          "text": "Kellel on parem muusikamaitse.",
+          "scores": { "sugis": 1 }
+        },
+        {
+          "text": "Kas inimesed on üldse huvitavad.",
+          "scores": { "talv": 1 }
+        },
+        {
+          "text": "Kas peaksime tegema midagi uut või jätkama vana plaaniga.",
+          "scores": { "kevad": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "text": "Milline oleks sinu kõige tõenäolisem delulu mõte?",
+      "options": [
+        {
+          "text": "Ma võiksin homme lihtsalt teise riiki kolida ja kõik oleks perfektne.",
+          "scores": { "suvi": 1 }
+        },
+        {
+          "text": "Ma olen kindlasti eelmises elus olnud väga elegantne inimene.",
+          "scores": { "sugis": 1 }
+        },
+        {
+          "text": "Ma olen lihtsalt liiga keeruline, et mind mõistetaks.",
+          "scores": { "talv": 1 }
+        },
+        {
+          "text": "See üks juhuslik otsus muudab kindlasti kogu mu elu.",
+          "scores": { "kevad": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "Vali üks lause, mis kirjeldab sinu elu kõige paremini.",
+      "options": [
+        {
+          "text": "„Midagi peab kogu aeg toimuma.“",
+          "scores": { "suvi": 1 }
+        },
+        {
+          "text": "„Ma lihtsalt tahan, et kõik oleks ilus.“",
+          "scores": { "sugis": 1 }
+        },
+        {
+          "text": "„Ma eelistan omaette olla.“",
+          "scores": { "talv": 1 }
+        },
+        {
+          "text": "„Ma ei tea, mis toimub, aga küll ma hakkama saan.“",
+          "scores": { "kevad": 1 }
+        }
+      ]
+    }
+  ],
+  "results": {
+    "suvi": {
+      "title": "Suvi",
+      "description": "Sa oled nagu suvi – energiline, spontaanne ja alati valmis midagi uut tegema. Sinuga juhtub pidevalt midagi ning igavust sa juba ei talu. Sa tood igasse seltskonda päikest ja head energiat.",
+      "image": "images/suvi.jpg",
+      "credit": "https://images.pexels.com/photos/8456247/pexels-photo-8456247.jpeg"
+    },
+    "sugis": {
+      "title": "Sügis",
+      "description": "Sa oled nagu sügis – stiilne, esteetiline ja natuke salapärane. Hindad häid filme, muusikat ja ilusaid pisiasju. Sul on oma maailm ja oma maitse, mida kõik ei pruugi mõista.",
+      "image": "images/sugis.jpg",
+      "credit": "https://images.pexels.com/photos/28846992/pexels-photo-28846992.jpeg"
+    },
+    "talv": {
+      "title": "Talv",
+      "description": "Sa oled nagu talv – salapärane, iseseisev ja natuke raskesti mõistetav. Sa ei vaja pidevalt teiste tähelepanu ning eelistad vahel omaette olla. Sinu veidrus on osa sinu võlust.",
+      "image": "images/talv.jpg",
+      "credit": "https://images.pexels.com/photos/36099839/pexels-photo-36099839.jpeg"
+    },
+    "kevad": {
+      "title": "Kevad",
+      "description": "Sa oled nagu kevad – muutlik, uudishimulik ja täis uusi ideid. Sa ei tea alati, mida tahad, aga oled valmis kõike proovima. Sinu elus võib iga päev midagi uut juhtuda.",
+      "image": "images/kevad.jpg",
+      "credit": "https://images.pexels.com/photos/21715795/pexels-photo-21715795.jpeg"
+    }
+  }
+}

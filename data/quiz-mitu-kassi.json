@@ -1,0 +1,253 @@
+
+{
+  "title": "Mitu kassi sul olema peaks?",
+  "description": "Vasta küsimustele ja saa teada, mitu kassi sinu iseloomu järgi sul olema peaks!",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Sa saad 24 tunniks nähtamatuks. Mis on esimene asi, mida teed?",
+      "options": [
+        {
+          "text": "Lähen inimeste vestlusi pealt kuulama, sest olen uudishimulik.",
+          "scores": { "0_kassi": 1 }
+        },
+        {
+          "text": "Lähen poodi ja proovin, kas saan tasuta asju.",
+          "scores": { "5plus_kassi": 1 }
+        },
+        {
+          "text": "Magan terve päeva, sest keegi ei saa mind segada.",
+          "scores": { "1_kass": 1 }
+        },
+        {
+          "text": "Lähen oma crush'i lähedusse ja käitun nagu NPC.",
+          "scores": { "2_kassi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Milline neist on sinu biggest red flag?",
+      "options": [
+        {
+          "text": "Ma ütlen „olen kohe valmis“, aga tegelikult pole isegi riides.",
+          "scores": { "2_kassi": 1 }
+        },
+        {
+          "text": "Ma kaon kolmeks tööpäevaks ja tulen tagasi nagu midagi poleks juhtunud.",
+          "scores": { "5plus_kassi": 1 }
+        },
+        {
+          "text": "Ma loen sõnumit, vastan peas ja unustan päriselt vastata.",
+          "scores": { "1_kass": 1 }
+        },
+        {
+          "text": "Ma teen inimese kohta järeldused tema Spotify playlist'i põhjal.",
+          "scores": { "0_kassi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Sa oled peol ja DJ paneb mängima ühe loo. Mis juhtub?",
+      "options": [
+        {
+          "text": "Olen kohe tantsupõranda keskel, isegi kui keegi teine ei tantsi.",
+          "scores": { "5plus_kassi": 1 }
+        },
+        {
+          "text": "Laulan kaasa, aga ainult siis, kui keegi mind ei vaata.",
+          "scores": { "1_kass": 1 }
+        },
+        {
+          "text": "Üritan aru saada, kes selle loo valis ja miks.",
+          "scores": { "0_kassi": 1 }
+        },
+        {
+          "text": "Teen silmsidet oma sõbraga ja teame mõlemad, et nüüd läheb asi käest ära.",
+          "scores": { "2_kassi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Milline oleks sinu reaktsioon, kui keegi ütleks sulle, et sa oled NPC?",
+      "options": [
+        {
+          "text": "„Vähemalt olen ma sinu mängus olemas.“",
+          "scores": { "2_kassi": 1 }
+        },
+        {
+          "text": "Hakkaksin mõtlema, kas äkki tal on õigus.",
+          "scores": { "1_kass": 1 }
+        },
+        {
+          "text": "Võtaksin seda isikliku solvanguna ja alustaksin beef'i.",
+          "scores": { "5plus_kassi": 1 }
+        },
+        {
+          "text": "Ütleksin „real“ ja läheksin oma teed.",
+          "scores": { "0_kassi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Sa saad valida ühe täiesti mõttetu privileegi. Mis see on?",
+      "options": [
+        {
+          "text": "Kõik inimesed peavad mu naljade peale naerma.",
+          "scores": { "5plus_kassi": 1 }
+        },
+        {
+          "text": "Ma ei pea kunagi enam nõusid pesema.",
+          "scores": { "1_kass": 1 }
+        },
+        {
+          "text": "Saan alati teada, kui keegi minust räägib.",
+          "scores": { "0_kassi": 1 }
+        },
+        {
+          "text": "Iga kord, kui ruumi sisenen, hakkab mängima minu soundtrack.",
+          "scores": { "2_kassi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "Sõber ütleb: „Mul on sulle üks idee.“ Mis on sinu reaktsioon?",
+      "options": [
+        {
+          "text": "„Ma olen sees.“ Ma ei tea isegi, milles.",
+          "scores": { "5plus_kassi": 1 }
+        },
+        {
+          "text": "„Kui palju see maksab?“",
+          "scores": { "1_kass": 1 }
+        },
+        {
+          "text": "„Kas see on seaduslik?“",
+          "scores": { "0_kassi": 1 }
+        },
+        {
+          "text": "„Okei, aga mis on worst case scenario?“",
+          "scores": { "2_kassi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "Milline oleks sinu kõige tõenäolisem ick?",
+      "options": [
+        {
+          "text": "Inimene plaksutab, kui lennuk maandub.",
+          "scores": { "0_kassi": 1 }
+        },
+        {
+          "text": "Keegi ütleb „nom nom“ pärast söömist.",
+          "scores": { "1_kass": 1 }
+        },
+        {
+          "text": "Inimene kõnnib aeglaselt täpselt keset kõnniteed.",
+          "scores": { "2_kassi": 1 }
+        },
+        {
+          "text": "Keegi ütleb „ma olen lihtsalt liiga aus inimene“ enne solvamist.",
+          "scores": { "5plus_kassi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "text": "Sa pead valima endale ühe uue elukutse.",
+      "options": [
+        {
+          "text": "Professionaalne voodis lamaja.",
+          "scores": { "1_kass": 1 }
+        },
+        {
+          "text": "Inimeste draama jälgija ja analüütik.",
+          "scores": { "0_kassi": 1 }
+        },
+        {
+          "text": "Festivalide ja pidude korraldaja.",
+          "scores": { "5plus_kassi": 1 }
+        },
+        {
+          "text": "Isikliku elu main character.",
+          "scores": { "2_kassi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "text": "Millise asja pärast sa kõige tõenäolisemalt kell 3 öösel üleval oled?",
+      "options": [
+        {
+          "text": "Vaatan 47 järjestikust videot teemal, mida ma homme enam ei mäleta.",
+          "scores": { "5plus_kassi": 1 }
+        },
+        {
+          "text": "Mõtlen üle mingit vestlust aastast 2022.",
+          "scores": { "2_kassi": 1 }
+        },
+        {
+          "text": "Olen lihtsalt näljane.",
+          "scores": { "1_kass": 1 }
+        },
+        {
+          "text": "Googeldan, kas pingviinidel on põlved.",
+          "scores": { "0_kassi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "Kui sa peaksid oma elu kohta ühe ausa confession'i tegema, mis see oleks?",
+      "options": [
+        {
+          "text": "Ma olen vahel täiesti delulu, aga vähemalt on lõbus.",
+          "scores": { "5plus_kassi": 1 }
+        },
+        {
+          "text": "Ma vajan tegelikult lihtsalt kaheksat tundi und ja rahu.",
+          "scores": { "1_kass": 1 }
+        },
+        {
+          "text": "Ma tean alati rohkem, kui välja näitan.",
+          "scores": { "0_kassi": 1 }
+        },
+        {
+          "text": "Ma olen oma elu kõrvaltegelane, kes arvab, et on main character.",
+          "scores": { "2_kassi": 1 }
+        }
+      ]
+    }
+  ],
+  "results": {
+    "0_kassi": {
+      "title": "0 kassi",
+      "description": "Sa oled iseseisev hing, kes hindab oma ruumi ja vaikust. Kassid on küll armsad, aga sa tead, et nende eest hoolitsemine tähendab ka vastutust. Võib-olla sobib sulle praegu lihtsalt teiste inimeste kasside vaatamine internetis.",
+      "image": "images/0kassi.jpg",
+      "credit": "https://images.pexels.com/photos/8727412/pexels-photo-8727412.jpeg"
+    },
+    "1_kass": {
+      "title": "1 kass",
+      "description": "Üks kass on sulle ideaalne. Sul on piisavalt armastust, et ühele karvasele tegelasele kogu tähelepanu anda, aga samas jääb sulle ka oma elu. Teie kahe vahel oleks kindlasti eriline side.",
+      "image": "images/1kass.jpg",
+      "credit": "https://images.pexels.com/photos/14488468/pexels-photo-14488468.jpeg"
+    },
+    "2_kassi": {
+      "title": "2 kassi",
+      "description": "Sa vajad kahte kassi, sest üksinda oleks neil liiga igav. Sinu kodus võiks toimuda pidev väike kassidraama, mängimine ja magamine. Sa oled valmis kahekordseks nunnuduseks ja kahekordseks kaoseks.",
+      "image": "images/2kassi.jpg",
+      "credit": "https://images.pexels.com/photos/5958806/pexels-photo-5958806.jpeg"
+    },
+    "5plus_kassi": {
+      "title": "5+ kassi",
+      "description": "Sa oled ametlikult kassiinimene. Sinu kodu võiks olla täis käppasid, karvu ja erinevaid iseloomusid. Sa ei vali kasse, kassid valivad sinu. Tõenäoliselt on sul juba mõttes nimed kassidele, keda sul veel pole.",
+      "image": "images/5kassi.jpg",
+      "credit": "https://images.pexels.com/photos/5292293/pexels-photo-5292293.jpeg"
+    }
+  }
+}
