@@ -1,12 +1,144 @@
 [
   {
-    "id": "",                          
-    "title": "",        
+    "id": "myth",                          
+    "title": "Milline mütoloogiline olend sa oled?",        
     "image": "images/",
-    "credit": "credit"         
+    "credit": ""         
   },
-{
-    "id": "",                   
+  {
+    "id": "crocs",                   
+    "title": "Milline crocs sa oled?",
+    "image": "",
+    "credit": ""
+  },
+  {
+    "id": "tropes",                   
+    "title": "Milline filmitegelase arhetüüp sa oled?",
+    "image": "",
+    "credit": ""
+  },
+  {
+    "id": "mullet",                   
+    "title": "Milline mullet sa oled?",
+    "image": "",
+    "credit": ""
+  },
+  {
+    "id": "bangs",                   
+    "title": "Milline tukk sa oled?",
+    "image": "",
+    "credit": ""
+  },
+  {
+    "id": "moustache",                   
+    "title": "Milline vunts sa oled?",
+    "image": "",
+    "credit": ""
+  },
+  {
+    "id": "breakup",                   
+    "title": "Kas sul on õigus või mitte?",
+    "image": "",
+    "credit": ""
+  },
+  {
+    "id": "caterpillar",                   
+    "title": "Milline röövik sa oled?",
+    "image": "",
+    "credit": ""
+  },
+  {
+    "id": "loser",                   
+    "title": "Kas sa oled luuser või mitte?",
+    "image": "",
+    "credit": ""
+  },
+  {
+    "id": "voodi",                   
+    "title": "Vasta küsimustele ja saad teada, mis voodi sa oled.",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "jousaaliharjutus",                   
+    "title": "Vasta küsimustele ja saad teada, missugune jõusaali harjutus sa oled.",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "kuifitoled",                   
+    "title": "Vasta küsimustele ja saad teada, kui fit sa oled.",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "kergejoustik",                   
+    "title": "Mis kergejõustiku ala sa oled?",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "kitarriakord",                   
+    "title": "Mis kitarriakord sa oled?",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "koeratoug",                   
+    "title": "Mis koeratõug sa oled?",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "videogame",                   
+    "title": "Milline videomäng sa oled?",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "politics",                   
+    "title": "Mis erakond sa oled?",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "redbull",                   
+    "title": "Milline Red Bull sa oled?",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "song",                   
+    "title": "Mis K-Pop Demon Huntersi laul sa oled?",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "boardgame",                   
+    "title": "Milline lauamäng sa oled?",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "demon",                   
+    "title": "Mis K-Pop Demon Huntersi tegelane sa oled?",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "quiz-",                   
+    "title": "",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "quiz-",                   
+    "title": "",
+    "image": "images/",
+    "credit": "credit"
+  },
+  {
+    "id": "quiz-",                   
     "title": "",
     "image": "images/",
     "credit": "credit"
