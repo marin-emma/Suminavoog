@@ -41,13 +41,14 @@
 }
 
 .ad-box {
-  background-color: #dcdcdc;
-  min-height: 250px;
+  background-color: #F7EA78;
+  min-height: 500px;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
   border-radius: 6px;
+  margin-bottom: 25px;
 }
 
 #quiz-container {
