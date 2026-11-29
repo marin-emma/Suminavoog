@@ -1,0 +1,253 @@
+
+{
+  "title": "Mis kodujuustu maitse sa oled?",
+  "description": "Vasta küsimustele ja saa teada, milline kodujuustu maitse sinu iseloomuga kõige paremini sobib!",
+  "results": {
+    "sokolaad": {
+      "title": "Šokolaaditükkidega kodujuust",
+      "description": "Sa oled seltskonna päikesekiir! Sinu ümber on alati hea energia ja oskad ka kõige tavalisema päeva eriliseks muuta. Elu on nautimiseks ja sina võtad sellest maksimumi.",
+      "image": "images/sokolaad.jpg",
+      "credit": "https://images.pexels.com/photos/6167328/pexels-photo-6167328.jpeg"
+    },
+    "soolakurk": {
+      "title": "Soolakurgi kodujuust",
+      "description": "Sa oled ettearvamatu, julge ja natuke kaootiline. Sul on alati mõni pöörane idee varuks ning igav sinuga juba ei hakka. Sa ei karda teistest erineda.",
+      "image": "images/soolakurk.jpg",
+      "credit": "https://images.pexels.com/photos/37854914/pexels-photo-37854914.jpeg"
+    },
+    "laktoosivaba": {
+      "title": "Laktoosivaba kodujuust",
+      "description": "Sa oled salapärane ja iseseisev. Sa ei viitsi mõttetute asjade peale aega raisata ning ütled välja selle, mida teised ainult mõtlevad. Sinu huumor ei sobi kõigile, aga just see teebki sind eriliseks.",
+      "image": "images/laktoosivaba.jpg",
+      "credit": "https://images.pexels.com/photos/11281296/pexels-photo-11281296.jpeg"
+    },
+    "klassikaline": {
+      "title": "Klassikaline kodujuust",
+      "description": "Sa oled usaldusväärne, organiseeritud ja tead alati, mida teed. Sõbrad võivad sinu peale kindlad olla ning sulle meeldib, kui asjad on kontrolli all. Klassika ei lähe kunagi moest!",
+      "image": "images/klassikaline.jpg",
+      "credit": "https://images.pexels.com/photos/10165775/pexels-photo-10165775.jpeg"
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "Sulle antakse võimalus üheks päevaks üks seadus kehtestada. Mis see oleks?",
+      "options": [
+        {
+          "text": "Kõik peavad vähemalt korra päevas kellelegi komplimendi tegema.",
+          "scores": { "sokolaad": 1 }
+        },
+        {
+          "text": "Neljapäeviti võib töölt ja koolist lihtsalt ära minna.",
+          "scores": { "soolakurk": 1 }
+        },
+        {
+          "text": "Kõik ebameeldivad inimesed peavad kandma kellukest.",
+          "scores": { "laktoosivaba": 1 }
+        },
+        {
+          "text": "Iga inimene peab enne arvamuse avaldamist 10 sekundit mõtlema.",
+          "scores": { "klassikaline": 1 }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Millise asja üle sa kõige tõenäolisemalt vaidlema hakkad?",
+      "options": [
+        {
+          "text": "Selle üle, et minu meetod on objektiivselt kõige parem.",
+          "scores": { "klassikaline": 1 }
+        },
+        {
+          "text": "Selle üle, kas ananass käib pitsa peale.",
+          "scores": { "soolakurk": 1 }
+        },
+        {
+          "text": "Selle üle, et elu on liiga lühike, et kõike nii tõsiselt võtta.",
+          "scores": { "sokolaad": 1 }
+        },
+        {
+          "text": "Selle üle, et inimesed ei oska isegi lihtsaid asju õigesti teha.",
+          "scores": { "laktoosivaba": 1 }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Kui sa saaksid ühe täiesti suvalise asja tasuta terveks eluks, mille valiksid?",
+      "options": [
+        {
+          "text": "Kõik lennupiletid.",
+          "scores": { "soolakurk": 1 }
+        },
+        {
+          "text": "Kõik magustoidud maailma restoranides.",
+          "scores": { "sokolaad": 1 }
+        },
+        {
+          "text": "Kõik vajalikud kodumasinad ja tehnikavidinad.",
+          "scores": { "klassikaline": 1 }
+        },
+        {
+          "text": "Kõik parkimistrahvid ja muud ebameeldivad arved.",
+          "scores": { "laktoosivaba": 1 }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Sa oled grupitöös...",
+      "options": [
+        {
+          "text": "See inimene, kes teeb asja lõpuks ise ära, sest nii on kindlam.",
+          "scores": { "klassikaline": 1 }
+        },
+        {
+          "text": "See, kes pakub kõige hullemaid, aga samas geniaalseid ideid.",
+          "scores": { "soolakurk": 1 }
+        },
+        {
+          "text": "See, kes toob kõigile snäkke ja hoiab moraali üleval.",
+          "scores": { "sokolaad": 1 }
+        },
+        {
+          "text": "See, kes küsib, miks me üldse seda teeme.",
+          "scores": { "laktoosivaba": 1 }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Milline oleks sinu reality-show nimi?",
+      "options": [
+        {
+          "text": "„Ma ütlesin ju, et mul on õigus“",
+          "scores": { "klassikaline": 1 }
+        },
+        {
+          "text": "„Kas see on normaalne?“",
+          "scores": { "laktoosivaba": 1 }
+        },
+        {
+          "text": "„Elu on lill (vist)“",
+          "scores": { "sokolaad": 1 }
+        },
+        {
+          "text": "„Ma ei taha siin olla“",
+          "scores": { "soolakurk": 1 }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Millise poe osakonda sind kõige tõenäolisemalt ära kaotatakse?",
+      "options": [
+        {
+          "text": "Kodutarbed, sest keegi peab selle segaduse ära organiseerima.",
+          "scores": { "klassikaline": 1 }
+        },
+        {
+          "text": "Hooajakaubad, sest sealt leiab kõige veidramaid asju.",
+          "scores": { "soolakurk": 1 }
+        },
+        {
+          "text": "Maiustused, sest elu peab nautima.",
+          "scores": { "sokolaad": 1 }
+        },
+        {
+          "text": "Külmlett, sest ma lihtsalt vaatan, mis siin toimub.",
+          "scores": { "laktoosivaba": 1 }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Kui sinu elu oleks arvutimäng, mis oleks sinu peamine probleem?",
+      "options": [
+        {
+          "text": "Ma ei oska kaotada.",
+          "scores": { "klassikaline": 1 }
+        },
+        {
+          "text": "Ma vajutan alati vale nuppu.",
+          "scores": { "soolakurk": 1 }
+        },
+        {
+          "text": "Ma unustan, mis mu missioon üldse oli.",
+          "scores": { "laktoosivaba": 1 }
+        },
+        {
+          "text": "Ma olen kogemata sattunud mängu, mida ma ei tahtnud mängida.",
+          "scores": { "sokolaad": 1 }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Millise sõnumi saadad sõbrale kell 02.17?",
+      "options": [
+        {
+          "text": "„Mul tuli üks mõte, kuula nüüd.“",
+          "scores": { "soolakurk": 1 }
+        },
+        {
+          "text": "„Kas sa oled kunagi mõelnud, et tuvid on lihtsalt õhus elavad rotid?“",
+          "scores": { "laktoosivaba": 1 }
+        },
+        {
+          "text": "„Ma armastan sind, sa oled nii tore.“",
+          "scores": { "sokolaad": 1 }
+        },
+        {
+          "text": "„Ma olen teinud ühe väga halva otsuse.“",
+          "scores": { "klassikaline": 1 }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Vali endale amet, mida sa tegelikult kunagi teha ei tahaks.",
+      "options": [
+        {
+          "text": "Kohtunik.",
+          "scores": { "klassikaline": 1 }
+        },
+        {
+          "text": "Tsirkuse direktor.",
+          "scores": { "soolakurk": 1 }
+        },
+        {
+          "text": "Kommide kvaliteedikontrollija.",
+          "scores": { "sokolaad": 1 }
+        },
+        {
+          "text": "Lennujaama pagasikäitleja.",
+          "scores": { "laktoosivaba": 1 }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Milline lause kirjeldab sinu elu kõige paremini?",
+      "options": [
+        {
+          "text": "Kui miski töötab, siis ära puutu seda.",
+          "scores": { "klassikaline": 1 }
+        },
+        {
+          "text": "Ma ei tea, mis toimub, aga olen huvitatud.",
+          "scores": { "soolakurk": 1 }
+        },
+        {
+          "text": "Vähemalt oli lõbus.",
+          "scores": { "sokolaad": 1 }
+        },
+        {
+          "text": "Ma tahaksin rääkida juhatajaga.",
+          "scores": { "laktoosivaba": 1 }
+        }
+      ]
+    }
+  ]
+}

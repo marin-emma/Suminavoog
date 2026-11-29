@@ -1,0 +1,253 @@
+
+{
+  "title": "Mis võileivamääre sa oled?",
+  "description": "Vasta küsimustele ja saa teada, milline võileivamääre sinu iseloomuga kõige paremini sobib!",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Sulle antakse 1000 eurot, aga pead selle ühe päevaga ära kulutama. Mida teed?",
+      "options": [
+        {
+          "text": "Ostan midagi, mida olen juba ammu tahtnud.",
+          "scores": { "merevaik": 1 }
+        },
+        {
+          "text": "Panen suurema osa kõrvale ja mõtlen rahulikult.",
+          "scores": { "voi": 1 }
+        },
+        {
+          "text": "Lähen restorani ja tellin kõige veidrama asja menüüst.",
+          "scores": { "pasteet": 1 }
+        },
+        {
+          "text": "Ei tea, jätan lihtsalt pangakontole.",
+          "scores": { "mitte_midagi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Milline on sinu biggest ick?",
+      "options": [
+        {
+          "text": "Inimene, kes räägib ainult endast.",
+          "scores": { "voi": 1 }
+        },
+        {
+          "text": "Inimene, kes ütleb „ma olen lihtsalt teistsugune“.",
+          "scores": { "merevaik": 1 }
+        },
+        {
+          "text": "Inimene, kes ei oska isegi muna keeta.",
+          "scores": { "pasteet": 1 }
+        },
+        {
+          "text": "Inimene, kes sööb kuiva saia.",
+          "scores": { "mitte_midagi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Sa oled sõpradega väljas ja keegi ütleb: „Teeme midagi spontaanset.“ Mis on sinu reaktsioon?",
+      "options": [
+        {
+          "text": "JAH, ma olen valmis.",
+          "scores": { "merevaik": 1 }
+        },
+        {
+          "text": "Mis kell ja kus?",
+          "scores": { "voi": 1 }
+        },
+        {
+          "text": "Mul on tegelikult üks väga kahtlane idee.",
+          "scores": { "pasteet": 1 }
+        },
+        {
+          "text": "Kas me ei võiks lihtsalt koju minna?",
+          "scores": { "mitte_midagi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Millise täiesti suvalise asja üle sa võiksid loengu pidada?",
+      "options": [
+        {
+          "text": "Miks minu muusikamaitse on objektiivselt parem.",
+          "scores": { "merevaik": 1 }
+        },
+        {
+          "text": "Kuidas inimestel oleks lihtsam, kui nad lihtsalt rahulikult võtaksid.",
+          "scores": { "voi": 1 }
+        },
+        {
+          "text": "Miks vanad filmid on tegelikult palju paremad.",
+          "scores": { "pasteet": 1 }
+        },
+        {
+          "text": "Miks ma ei viitsi mitte millestki rääkida.",
+          "scores": { "mitte_midagi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Millise rolli võtad sõpruskonnas?",
+      "options": [
+        {
+          "text": "See, kes kõik plaanid välja mõtleb.",
+          "scores": { "merevaik": 1 }
+        },
+        {
+          "text": "See, kes kõigega kaasa tuleb, aga ise midagi ei otsusta.",
+          "scores": { "voi": 1 }
+        },
+        {
+          "text": "See, kellel on alati mingi oma arvamus ja väike draama.",
+          "scores": { "pasteet": 1 }
+        },
+        {
+          "text": "See, kes tuleb kohale ainult siis, kui süüa pakutakse.",
+          "scores": { "mitte_midagi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "Kui sinu elu oleks restoran, milline see oleks?",
+      "options": [
+        {
+          "text": "Väga fancy koht, kus isegi vesi maksab 8 eurot.",
+          "scores": { "merevaik": 1 }
+        },
+        {
+          "text": "Hubane kohvik, kus kõik on lihtsalt mõnus.",
+          "scores": { "voi": 1 }
+        },
+        {
+          "text": "Vana kõrts, kus menüü on aastast 1987.",
+          "scores": { "pasteet": 1 }
+        },
+        {
+          "text": "Restoran, kus menüüs on ainult tühi taldrik.",
+          "scores": { "mitte_midagi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "Millise komplimendi sa kõige parema meelega saaksid?",
+      "options": [
+        {
+          "text": "„Sul on nii hea maitse.“",
+          "scores": { "merevaik": 1 }
+        },
+        {
+          "text": "„Sinuga on alati nii lihtne olla.“",
+          "scores": { "voi": 1 }
+        },
+        {
+          "text": "„Sa oled ikka päris omapärane inimene.“",
+          "scores": { "pasteet": 1 }
+        },
+        {
+          "text": "„Sa oled nii vaikne ja rahulik.“",
+          "scores": { "mitte_midagi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "text": "Sa pead valima ühe asja, mida terve nädala süüa. Mis see on?",
+      "options": [
+        {
+          "text": "Pasta parmesaniga.",
+          "scores": { "merevaik": 1 }
+        },
+        {
+          "text": "Võileivad ja kohv.",
+          "scores": { "voi": 1 }
+        },
+        {
+          "text": "Kartul, kaste ja midagi väga kodust.",
+          "scores": { "pasteet": 1 }
+        },
+        {
+          "text": "Õhk ja lootus.",
+          "scores": { "mitte_midagi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "text": "Milline oleks sinu kõige tõenäolisem conspiracy theory?",
+      "options": [
+        {
+          "text": "Kõik inimesed teesklevad, et neile tegelikult meeldib kohv.",
+          "scores": { "merevaik": 1 }
+        },
+        {
+          "text": "Aeg liigub kiiremini, kui sul on midagi teha.",
+          "scores": { "voi": 1 }
+        },
+        {
+          "text": "Mõned inimesed on tegelikult lihtsalt NPC-d.",
+          "scores": { "pasteet": 1 }
+        },
+        {
+          "text": "Külmkapp teeb öösel ise hääli, et tähelepanu saada.",
+          "scores": { "mitte_midagi": 1 }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "Vali üks lause, mis kirjeldab sinu elu kõige paremini.",
+      "options": [
+        {
+          "text": "Ma ei ole kõigi jaoks, aga õiged inimesed saavad aru.",
+          "scores": { "merevaik": 1 }
+        },
+        {
+          "text": "It is what it is.",
+          "scores": { "voi": 1 }
+        },
+        {
+          "text": "Ma olen liiga vana selle jama jaoks.",
+          "scores": { "pasteet": 1 }
+        },
+        {
+          "text": "Ma lihtsalt eksisteerin.",
+          "scores": { "mitte_midagi": 1 }
+        }
+      ]
+    }
+  ],
+  "results": {
+    "merevaik": {
+      "title": "Merevaik",
+      "description": "Sa oled klass omaette. Sul on oma arvamus, hea maitse ja sa tead täpselt, mida tahad. Sa ei pea kõigile meeldima, sest sinu arvates on kvaliteet tähtsam kui kvantiteet.",
+      "image": "images/merevaik.jpg",
+      "credit": "https://images.pexels.com/photos/21835296/pexels-photo-21835296.jpeg"
+    },
+    "voi": {
+      "title": "Või",
+      "description": "Sa oled rahulik, usaldusväärne ja sobid peaaegu igasse olukorda. Sinuga on lihtne olla ja sa ei vaja liigset draamat. Oled nagu hea vana võileib – alati kindel valik.",
+      "image": "images/voi.jpg",
+      "credit": "https://images.pexels.com/photos/15703465/pexels-photo-15703465.jpeg"
+    },
+    "pasteet": {
+      "title": "Pasteet",
+      "description": "Sa oled omapärane tegelane ja kindlasti mitte kõigi maitse. Sul on oma maailm, oma arvamused ja vahel ka natuke kahtlased ideed. Igav sinuga juba ei hakka!",
+      "image": "images/pasteet.jpg",
+      "credit": "https://images.pexels.com/photos/19904787/pexels-photo-19904787.jpeg"
+    },
+    "mitte_midagi": {
+      "title": "Mitte midagi",
+      "description": "Sa oled lihtsalt omaette lainepikkusel. Sa ei viitsi üle mõelda ega asju keeruliseks ajada. Mõnikord on parim plaan see, kui plaani üldse pole.",
+      "image": "images/mitte_midagi.jpg",
+      "credit": "https://images.pexels.com/photos/8599593/pexels-photo-8599593.jpeg"
+    }
+  }
+}

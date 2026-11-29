@@ -1,0 +1,253 @@
+
+{
+  "title": "Mis kassitõug oled?",
+  "description": "Vasta küsimustele ja saa teada, milline kass sa oled!",
+  "results": {
+    "oranz": {
+      "title": "Sa oled oranž kass!",
+      "description": "Sa oled hullumeelne, ettearvamatu ja alati valmis midagi pöörast tegema. Sinuga ei hakka kunagi igav!",
+      "image": "images/oranz.jpg",
+      "credit": "https://images.unsplash.com/photo-1698170928357-a4671f4ef461?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    "ragdoll": {
+      "title": "Sa oled ragdoll!",
+      "description": "Sa oled rahulik ja laisk ning naudid elu omas tempos. Sinu lemmiktegevus on lihtsalt eksisteerimine ja magamine.",
+      "image": "images/ragdoll.jpg",
+      "credit": "https://images.unsplash.com/photo-1669940613496-2571f36ea36d?q=80&w=1035&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    "must": {
+      "title": "Sa oled must kass!",
+      "description": "Sa oled salapärane, vaikne ja natuke raskesti mõistetav. Sa tead rohkem, kui välja näitad.",
+      "image": "images/must.jpg",
+      "credit": "https://images.unsplash.com/photo-1773409862747-6271aff9e0a5?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    },
+    "mainecoon": {
+      "title": "Sa oled Maine Coon!",
+      "description": "Sa oled tõeline boss! Enesekindel, naljakas ja alati tähelepanu keskpunktis. Loomulikult käib maailm sinu ümber.",
+      "image": "images/mainecoon.jpg",
+      "credit": "https://images.unsplash.com/photo-1522224760669-4016df02b454?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "Milline on sinu roll sõprusgrupis?",
+      "options": [
+        {
+          "text": "Vaikne ja teab kõigi saladusi",
+          "scores": { "must": 1 }
+        },
+        {
+          "text": "Crazy one",
+          "scores": { "oranz": 1 }
+        },
+        {
+          "text": "Lazy, kes lihtsalt eksisteerib",
+          "scores": { "ragdoll": 1 }
+        },
+        {
+          "text": "Kõige naljakam ja kõige parem sõber",
+          "scores": { "mainecoon": 1 }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Kui keegi sulle ei vasta, siis sina…",
+      "options": [
+        {
+          "text": "Saadan veel 15 sõnumit.",
+          "scores": { "oranz": 1 }
+        },
+        {
+          "text": "Kaon tema elust ja ei räägi talle enam kunagi.",
+          "scores": { "must": 1 }
+        },
+        {
+          "text": "MIND ignoreeritakse?",
+          "scores": { "mainecoon": 1 }
+        },
+        {
+          "text": "Unustan, et ma talle üldse kirjutasin.",
+          "scores": { "ragdoll": 1 }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Mis oleks sinu kõige tõenäolisem põhjus vahistamiseks?",
+      "options": [
+        {
+          "text": "Avalikus kohas ilma põhjuseta karjumine.",
+          "scores": { "oranz": 1 }
+        },
+        {
+          "text": "Kahtlase tegevuse eest, mida keegi tõestada ei suuda.",
+          "scores": { "must": 1 }
+        },
+        {
+          "text": "Liiga palju aurat, et see seadusega lubatud oleks.",
+          "scores": { "mainecoon": 1 }
+        },
+        {
+          "text": "Magasin kohtuistungist maha.",
+          "scores": { "ragdoll": 1 }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Vali üks elufilosoofia:",
+      "options": [
+        {
+          "text": "Fuck it, we ball.",
+          "scores": { "oranz": 1 }
+        },
+        {
+          "text": "Trust nobody.",
+          "scores": { "must": 1 }
+        },
+        {
+          "text": "I am the prize.",
+          "scores": { "mainecoon": 1 }
+        },
+        {
+          "text": "It is what it is.",
+          "scores": { "ragdoll": 1 }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Kui sinu elu oleks film, mis žanr see oleks?",
+      "options": [
+        {
+          "text": "Komöödia, kus keegi ei tea, mis toimub.",
+          "scores": { "oranz": 1 }
+        },
+        {
+          "text": "Psühholoogiline thriller.",
+          "scores": { "must": 1 }
+        },
+        {
+          "text": "Dokumentaalfilm minu ülemvõimust.",
+          "scores": { "mainecoon": 1 }
+        },
+        {
+          "text": "4 tundi kestnud uinak.",
+          "scores": { "ragdoll": 1 }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Mis on sinu kõige suurem red flag?",
+      "options": [
+        {
+          "text": "Teen otsuseid ilma mõtlemata.",
+          "scores": { "oranz": 1 }
+        },
+        {
+          "text": "Ma tean liiga palju ja räägin liiga vähe.",
+          "scores": { "must": 1 }
+        },
+        {
+          "text": "Mul on alati õigus. Isegi siis, kui mul pole.",
+          "scores": { "mainecoon": 1 }
+        },
+        {
+          "text": "Vastan sõnumitele kolme kuni viie tööpäeva jooksul.",
+          "scores": { "ragdoll": 1 }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Milline oleks sinu supervõime?",
+      "options": [
+        {
+          "text": "Muutuda oranžiks iga kord, kui teen midagi rumalat.",
+          "scores": { "oranz": 1 }
+        },
+        {
+          "text": "Muutuda nähtamatuks ja kõiki salaja jälgida.",
+          "scores": { "must": 1 }
+        },
+        {
+          "text": "Muuta iga ruum enda catwalk'iks.",
+          "scores": { "mainecoon": 1 }
+        },
+        {
+          "text": "Magada 20 tundi ja olla ikka väsinud.",
+          "scores": { "ragdoll": 1 }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Sa oled peol. Kus sind leida võib?",
+      "options": [
+        {
+          "text": "Tantsimas nagu mu elu sõltuks sellest.",
+          "scores": { "oranz": 1 }
+        },
+        {
+          "text": "Kusagil nurgas inimesi analüüsimas.",
+          "scores": { "must": 1 }
+        },
+        {
+          "text": "Keset tantsupõrandat, sest loomulikult.",
+          "scores": { "mainecoon": 1 }
+        },
+        {
+          "text": "Diivanil, ootamas, et saaks koju minna.",
+          "scores": { "ragdoll": 1 }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Kuidas sa flirdid?",
+      "options": [
+        {
+          "text": "Teen midagi nii piinlikku, et tahan riigist lahkuda.",
+          "scores": { "oranz": 1 }
+        },
+        {
+          "text": "Vaatan teda eemalt ja ei ütle kunagi midagi.",
+          "scores": { "must": 1 }
+        },
+        {
+          "text": "Eeldan, et ta on juba minusse armunud.",
+          "scores": { "mainecoon": 1 }
+        },
+        {
+          "text": "Jään magama enne, kui midagi juhtub.",
+          "scores": { "ragdoll": 1 }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Vali endale üks needus:",
+      "options": [
+        {
+          "text": "Iga kord, kui räägid, ütled midagi piinlikku.",
+          "scores": { "oranz": 1 }
+        },
+        {
+          "text": "Kõik arvavad, et oled salaja kurjategija.",
+          "scores": { "must": 1 }
+        },
+        {
+          "text": "Kõik tahavad sinuga võistelda.",
+          "scores": { "mainecoon": 1 }
+        },
+        {
+          "text": "Sa oled alati unine, isegi oma unenägudes.",
+          "scores": { "ragdoll": 1 }
+        }
+      ]
+    }
+  ]
+}
