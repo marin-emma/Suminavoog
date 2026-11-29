@@ -56,44 +56,44 @@
   {
     "id": "voodi",                   
     "title": "Vasta küsimustele ja saad teada, mis voodi sa oled.",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/kingsize.jpg",
+    "credit": "https://www.pexels.com/photo/a-cozy-bedroom-5889900/"
   },
   {
     "id": "jousaaliharjutus",                   
     "title": "Vasta küsimustele ja saad teada, missugune jõusaali harjutus sa oled.",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/squat.jpg",
+    "credit": "https://unsplash.com/photos/a-person-in-a-gym-vCOd2HJ97AI"
   },
   {
     "id": "kuifitoled",                   
     "title": "Vasta küsimustele ja saad teada, kui fit sa oled.",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/fit.jpg",
+    "credit": "https://unsplash.com/photos/a-man-and-a-woman-standing-next-to-each-other-_7C3AnUy2xg"
   },
   {
     "id": "kergejoustik",                   
     "title": "Mis kergejõustiku ala sa oled?",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/maraton.jpg",
+    "credit": "https://www.pexels.com/photo/sydney-city-marathon-with-diverse-runners-28907576/"
   },
   {
     "id": "kitarriakord",                   
     "title": "Mis kitarriakord sa oled?",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/kitarr.jpg",
+    "credit": "https://unsplash.com/photos/yellow-acoustic-guitar-leaning-on-wall-M_dJ_ScwaLE"
   },
   {
     "id": "koeratoug",                   
     "title": "Mis koeratõug sa oled?",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/husky.jpg",
+    "credit": "https://unsplash.com/photos/a-husky-dog-with-blue-eyes-standing-in-the-snow-vtWWj6KRFhY"
   },
   {
     "id": "videogame",                   
     "title": "Milline videomäng sa oled?",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/roblox.jpg",
+    "credit": "https://unsplash.com/photos/a-laptop-with-a-screen-TWcT7gG59js"
   },
   {
     "id": "politics",                   
@@ -155,11 +155,5 @@
     "title": "Mitu kassi sul olema peaks?",
     "image": "images/mitukassi.jpg",
     "credit": "https://images.pexels.com/photos/12201994/pexels-photo-12201994.jpeg"
-  },
-  {
-    "id": "quiz-",                   
-    "title": "",
-    "image": "images/",
-    "credit": "credit"
   }
 ]

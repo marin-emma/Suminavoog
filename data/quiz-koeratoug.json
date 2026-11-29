@@ -5,26 +5,26 @@
     "husky": {
       "title": "Sa oled Husky",
       "description": "Oled väga energiline. Vajad pidevalt uusi väljakutseid ja teed asju sageli täiesti omamoodi. Oled natuke reeglitevaba, kangekaelne, aga üliaktiivne ja seiklusjanuline.",
-      "image": "",
-      "credit": ""
+      "image": "images/husky.jpg",
+      "credit": "https://unsplash.com/photos/a-husky-dog-with-blue-eyes-standing-in-the-snow-vtWWj6KRFhY"
     },
     "kuldne-retriiver": {
       "title": "Sa oled Kuldne retriiver",
       "description": "Oled sõbralik, kohanev ja positiivne. Sulle meeldib liikuda ja asjadega tegeleda. Oled tasakaalukas: teed rõõmuga trenni ja muid asju, aga naudid täiega ka sööki ja lebotamist.",
-      "image": "",
-      "credit": ""
+      "image": "images/retriiver.jpg",
+      "credit": "https://unsplash.com/photos/a-dog-sitting-in-the-grass-with-its-tongue-out-rFao8fcvTdY"
     },
     "mops": {
       "title": "Sa oled Mops",
       "description": "Hindad üle kõige mugavust, head toitu ja rahu. Sinu motoks on “Miks ma peaks jooksma kui saab pikutada?”. Oled seltskondlik ja armas.",
-      "image": "",
-      "credit": ""
+      "image": "images/mops.jpg",
+      "credit": "https://unsplash.com/photos/a-pug-dog-sitting-on-the-floor-with-its-tongue-hanging-out-mEKpd6UTs2E"
     },
     "saksa-lambakoer": {
       "title": "Sa oled Saksa lambakoer",
       "description": "Oled kohusetundlik, sihikindel ja struktureeritud. Kui sulle on antud mõni ülesanne või plaan, teed selle ära sõltumata oludest. Hindad rutiini, tõhusust ja tulemusi ning suunad oma energiat eesmärkide täitmisele.",
-      "image": "",
-      "credit": ""
+      "image": "images/lambakoer.jpg",
+      "credit": "https://unsplash.com/photos/a-dog-lying-on-the-ground-KV1pVY72r-A"
     }
   },
   "questions": [
