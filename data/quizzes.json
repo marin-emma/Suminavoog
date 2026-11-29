@@ -2,56 +2,56 @@
   {
     "id": "myth",                          
     "title": "Milline mütoloogiline olend sa oled?",        
-    "image": "images/",
-    "credit": ""         
+    "image": "images/siren.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Syreny_(%22Sirens%22)_-_Wilhelm_Kotarbi%C5%84ski.jpg"   
   },
   {
     "id": "crocs",                   
     "title": "Milline crocs sa oled?",
-    "image": "",
-    "credit": ""
+    "image": "images/classic-clog.jpg",
+    "credit": "https://unsplash.com/photos/a-person-wearing-a-green-clogger-shoe-in-a-park-Qv9F1y2GHk8?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
   },
   {
     "id": "tropes",                   
     "title": "Milline filmitegelase arhetüüp sa oled?",
-    "image": "",
-    "credit": ""
+    "image": "images/main-character.jpg",
+    "credit": "https://unsplash.com/photos/a-person-sitting-on-a-ledge-with-a-violin-qRFhpx4773w?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
   },
   {
     "id": "mullet",                   
     "title": "Milline mullet sa oled?",
-    "image": "",
-    "credit": ""
+    "image": "images/skullet.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Skullet.jpg"
   },
   {
     "id": "bangs",                   
     "title": "Milline tukk sa oled?",
-    "image": "",
-    "credit": ""
+    "image": "images/micro.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Audrey_Hepburn_Roman_Holiday_cropped.jpg"
   },
   {
     "id": "moustache",                   
     "title": "Milline vunts sa oled?",
-    "image": "",
-    "credit": ""
+    "image": "images/toothbrush.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin.jpg"
   },
   {
     "id": "breakup",                   
     "title": "Kas sul on õigus või mitte?",
-    "image": "",
-    "credit": ""
+    "image": "images/educate.jpg",
+    "credit": "https://unsplash.com/photos/photo-of-brown-wooden-bookshelf-xrbbXIXAWY0?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
   },
   {
     "id": "caterpillar",                   
     "title": "Milline röövik sa oled?",
-    "image": "",
-    "credit": ""
+    "image": "images/privet.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Sphinx_ligustri,_the_privet_hawk_moth_caterpillar_-IMG_4919.jpg"
   },
   {
     "id": "loser",                   
     "title": "Kas sa oled luuser või mitte?",
-    "image": "",
-    "credit": ""
+    "image": "images/not-loser.jpg",
+    "credit": "https://unsplash.com/photos/a-hand-giving-a-thumbs-up-sign-against-a-green-background-DHvKXnq2IfU?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
   },
   {
     "id": "voodi",                   
@@ -98,32 +98,32 @@
   {
     "id": "politics",                   
     "title": "Mis erakond sa oled?",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/correct.jpg",
+    "credit": "https://unsplash.com/photos/legislative-chamber-with-red-seats-wqLGlhjr6Og?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
   },
   {
     "id": "redbull",                   
     "title": "Milline Red Bull sa oled?",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/peach.jpg",
+    "credit": "https://unsplash.com/photos/a-pile-of-peaches-with-a-leaf-on-top-H4QpChoce7I?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
   },
   {
     "id": "song",                   
     "title": "Mis K-Pop Demon Huntersi laul sa oled?",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/free.jpg",
+    "credit": "https://unsplash.com/photos/soft-pink-and-orange-clouds-in-a-pastel-sky-A3u8Ugv1EAw?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
   },
   {
     "id": "boardgame",                   
     "title": "Milline lauamäng sa oled?",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/alias.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Gaymers%27_night_-_pelataan_homona,_Nuorten_Pride_2015_(museovirasto.327575D7F79F993013A8A3ABABC0F541).jpg"
   },
   {
     "id": "demon",                   
     "title": "Mis K-Pop Demon Huntersi tegelane sa oled?",
-    "image": "images/",
-    "credit": "credit"
+    "image": "images/derpy.jpg",
+    "credit": "https://unsplash.com/photos/brown-and-black-tiger-showing-tongue-DJ4vjcD0s0I?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText"
   },
   {
     
