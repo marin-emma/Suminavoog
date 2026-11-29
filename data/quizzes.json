@@ -130,19 +130,19 @@
     "id": "kassitõug",                   
     "title": "Mis kassitõug sa oled?",
     "image": "images/mainecoon.jpg",
-    "credit": "credit"
+    "credit": "https://images.unsplash.com/photo-1522224760669-4016df02b454?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
   },
   {
     "id": "kodujuust",                   
     "title": "Mis kodujuustu maitse sa oled?",
     "image": "images/klassikaline.jpg",
-    "credit": "credit"
+    "credit": "https://images.pexels.com/photos/10165775/pexels-photo-10165775.jpeg"
   },
   {
     "id": "võileib",                   
     "title": "Mis võileivamääre sa oled?",
     "image": "images/voi.jpg ",
-    "credit": "credit"
+    "credit": "https://images.pexels.com/photos/15703465/pexels-photo-15703465.jpeg"
   },
   {
     "id": "aastaaeg",                   

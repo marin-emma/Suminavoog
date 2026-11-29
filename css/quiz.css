@@ -187,3 +187,7 @@
   object-position: center;
   display: block;
 }
+
+#result-image[src*="oranz.jpg"] {
+    object-position: center 15%;
+}

@@ -88,3 +88,8 @@ body {
 .hidden {
   display: none !important;
 }
+
+.card-img-wrap img[src*="mitukassi.jpg"] {
+    object-fit: cover;
+    object-position: center 10% !important;
+}
